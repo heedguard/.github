@@ -8,11 +8,17 @@ HeedGuard knows what is installed on your Mac and your Linux servers, and tells 
 - **It reads, never writes.** No root, no telemetry, and your inventory stays on your Mac.
 - **Silence you can audit.** Every run says what it checked and what it could not verify.
 
-There is no public release yet: you can [build it from source](https://github.com/heedguard/heedguard#build-from-source).
+It is in beta, for macOS 13 or later:
+
+```bash
+brew install --cask heedguard/tap/heedguard
+```
+
+More at [heedguard.com](https://heedguard.com).
 
 | Repo | What it is |
 |---|---|
 | [heedguard](https://github.com/heedguard/heedguard) | The app and the command-line tool |
-| [homebrew-tap](https://github.com/heedguard/homebrew-tap) | Where releases will be published |
+| [homebrew-tap](https://github.com/heedguard/homebrew-tap) | The Homebrew tap that installs it |
 
 Found a vulnerability in HeedGuard? [Report it privately](https://github.com/heedguard/heedguard/security/advisories/new).
